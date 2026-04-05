@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Scan | NutriScan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="scan-page">
+  <!-- Ambient background shapes for the scan page -->
+  <div class="ambient-orbs" aria-hidden="true">
+    <span class="ambient-orb ambient-orb-a"></span>
+    <span class="ambient-orb ambient-orb-b"></span>
+    <span class="ambient-orb ambient-orb-c"></span>
+    <span class="ambient-orb ambient-orb-d"></span>
+    <span class="ambient-orb ambient-orb-e"></span>
+  </div>
+
+  <!-- Main scan-page layout -->
+  <main class="scan-layout">
+    <!-- Page heading and short instruction -->
+    <section class="scan-hero">
+      <p class="scan-kicker">NutriScan</p>
+      <h2>Upload a nutrition label</h2>
+    </section>
+
+    <!-- Primary upload action block -->
+    <section class="scan-primary-panel">
+      <div class="scan-primary-copy">
+        <p>Select a clear image of the nutrition table.</p>
+      </div>
+
+      <button type="button" class="scan-alt-btn" onclick="uploadImage()">
+        Upload From Gallery
+      </button>
+
+      <p class="scan-helper-note">
+        Best results come from a straight, well-lit nutrition label photo.
+      </p>
+    </section>
+
+    <!-- Quick step-by-step explanation of the scan flow -->
+    <section class="scan-steps">
+      <article class="scan-step-card">
+        <span class="scan-step-number">1</span>
+        <h4>Upload image</h4>
+        <p>Select a nutrition label from your gallery.</p>
+      </article>
+
+      <article class="scan-step-card">
+        <span class="scan-step-number">2</span>
+        <h4>Get result</h4>
+        <p>View health classification with reasoning.</p>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- Hidden file input triggered by the upload button -->
+  <input type="file" id="imageInput" accept="image/*" hidden />
+
+  <!-- Shared upload and navigation logic -->
+  <script src="app.js"></script>
+</body>
+</html>
